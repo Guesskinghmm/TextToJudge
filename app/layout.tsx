@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Outfit, JetBrains_Mono } from "next/font/google";
 import { ClerkProvider } from "@clerk/nextjs";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 const outfit = Outfit({
@@ -44,6 +45,7 @@ export default function RootLayout({
       >
         <body className="h-full bg-zinc-950 text-white font-sans selection:bg-violet-500/30">
           {children}
+          <SpeedInsights />
         </body>
       </html>
     </ClerkProvider>
